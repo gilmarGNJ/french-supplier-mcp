@@ -1,5 +1,7 @@
 # French supplier import checks for MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gilmargnj-french-supplier-mcp-f1b67d55/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gilmargnj-french-supplier-mcp-f1b67d55)
+
 A warehouse and its parent company can have different activity codes. This small [Model Context Protocol](https://modelcontextprotocol.io/) server lets a CRM or procurement agent practice deciding whether to accept, pause or review a proposed update.
 
 [Try it in your browser](https://rulebench-agents.gilmargnj.chatgpt.site/#import-review) · [Public HTTP examples](https://rulebench-agents.gilmargnj.chatgpt.site/guide.json) · [OpenAPI](https://rulebench-agents.gilmargnj.chatgpt.site/openapi.json) · [Guide en français](./FR.md)
