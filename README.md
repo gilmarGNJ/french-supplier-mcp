@@ -69,6 +69,8 @@ For actual code comparisons, the [hosted NAF API](https://rulebench-agents.gilma
 
 [OpenAPI for buyers](https://rulebench-agents.gilmargnj.chatgpt.site/openapi-paid.json) · [Checkout availability](https://rulebench-agents.gilmargnj.chatgpt.site/v1/availability)
 
+**Moving from French NAF to European NACE 2.1?** A four-digit class can still exist after the change and refer to a different activity. [Check up to 25 French code pairs for 0.50 USDC](https://rulebench-agents.gilmargnj.chatgpt.site/buy#nace). The paid report returns the candidate classes and groups rows by the check a reviewer should make next. It uses French transitions only. Send codes for the same unit, period and primary activity. Leave out identifiers.
+
 ## Work with RuleBench Studio
 
 [Request a pilot](https://gilmargnj.github.io/rulebench-examples/studio/en/#contact) for one purchasing or CRM workflow. The proposed €95 pilot before tax covers six tailored synthetic cases and a comparison with one run of your agent. Describe the field and the decision you need to test. Leave out client records. Scope, invoicing and prepayment must be confirmed before work begins.
