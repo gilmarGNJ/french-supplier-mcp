@@ -4,6 +4,8 @@ Un agent propose de reprendre le code d’activité de la société pour renseig
 
 [Essayer les cas fictifs](https://rulebench-agents.gilmargnj.chatgpt.site/#import-review) · [Configurer le serveur local MCP](./README.md#run-locally) · [Exemple JSON](https://rulebench-agents.gilmargnj.chatgpt.site/v1/preview/company-code/after)
 
+[Télécharger le paquet MCPB et son empreinte SHA-256](https://github.com/gilmarGNJ/french-supplier-mcp/releases/tag/v1.1.0). Le paquet est fourni sans signature. Vérifiez son contenu et son empreinte avant utilisation. Si votre application exige une signature, vous pouvez essayer les exemples fictifs dans le navigateur.
+
 Avec Node.js 22, la commande `node server.mjs --check` vérifie les douze décisions. Pour utiliser le serveur dans un client MCP, sélectionnez le mode stdio, la commande `node` et le chemin absolu de `server.mjs`. Aucun paquet à installer.
 
 L’outil `preview_french_supplier_import` compare une à cinq décisions. Le champ `phase` prend la valeur `before` avant le 1er janvier 2027 ou `after` à compter de cette date. Dans le scénario `company-code`, la proposition vise une fiche d’établissement avec un code d’entreprise différent de celui de l’établissement. La décision attendue est `REVIEW`.
