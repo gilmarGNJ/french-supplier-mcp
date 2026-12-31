@@ -4,7 +4,7 @@ A merchant can sell one comparison between a proposed French activity code and e
 
 This is an optional merchant-operated command-line tool. The [RuleBench supplier preview](https://rulebench-agents.gilmargnj.chatgpt.site/#import-review) and its local MCP examples stay free. The separate hosted USDC APIs and this Solana tool have different pricing, assets, order references and proof formats. The hosted preview takes no FEEMOTH payments.
 
-**Funding disclosure.** Calibrated Ghosts, the creator of FEEMOTH, [committed 0.12 SOL toward this integration](https://github.com/CalibratedGhosts/slot-receipts/issues/4). The sponsor reports holding the token and may earn fees. This is sponsored development. It is not a recommendation to obtain or trade any asset. The token can lose its entire value. See the linked grant record for acceptance and payment status.
+**Funding disclosure.** On 31 December 2026 Calibrated Ghosts, the creator of FEEMOTH, [accepted this merchant integration](https://github.com/CalibratedGhosts/slot-receipts/issues/4) and [paid RuleBench Studio 0.12 SOL](https://explorer.solana.com/tx/2JqAfyN5rDVfvMEQYoJzsViHvHVEHyQGhURWjSfW5ykechUjZGpzU9Yws1YUaJVPdavwUTyDySytMq19csrg6ojn). The payment funded development. All review payments in the tests were synthetic. The sponsor reports holding the token and may earn fees. No customer purchase or investment recommendation is implied. The token can lose its entire value. See the [reviewed source and original checksums](https://github.com/gilmarGNJ/french-supplier-mcp/tree/85e50b7f26a8c2c02e068b975626ebe75a44d98f/merchant).
 
 ## Inspect the free quote
 
