@@ -1,0 +1,33 @@
+{
+  "status": "QUOTE",
+  "product": "supplier-site-evidence/v1",
+  "purchase": "One decision and one reason comparing the proposed activity with evidence for this establishment. No registry lookup or CRM write.",
+  "network": "offline-synthetic",
+  "payable": false,
+  "orderRef": "92980d73a6eba00ef18a1f4f65281b71bf9f377a",
+  "requestDigest": "0b075bdccefcec82558bcfba013cca9a3de2e1aaaeecf0d8c9db17757bc4bd5f",
+  "resultCommitment": "69c893a61838f75d09a18defe81f774d2e644f7e13ddd27ee8dabea99ac42582",
+  "payer": "22222222222222222222222222222222222222222222",
+  "merchant": "33333333333333333333333333333333333333333333",
+  "mint": "Cv6bw86tS62ii3BzWkvDa6aawofoMXwkAgrYKHAEX3cA",
+  "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+  "token": "FEEMOTH",
+  "decimals": 6,
+  "amountAtomic": "1000000000",
+  "amount": "1000.000000",
+  "memo": "rb1:92980d73a6eba00ef18a1f4f65281b71bf9f377a:69c893a61838f75d09a18defe81f774d2e644f7e13ddd27ee8dabea99ac42582",
+  "issuedAt": 1798733807,
+  "expiresAt": 1798735607,
+  "clock": "Unix seconds, UTC. Inclusion before expiry is required.",
+  "payment": "Token-2022 transferChecked plus one SPL Memo v2",
+  "fees": "The merchant and payer need existing token accounts. The sender pays network fees in SOL. Creating an account can require SOL for rent. Neither cost is included. Only pay a current quote once. Retain the order reference and transaction signature for recovery.",
+  "limits": "One direct transfer. Use the quoted wallet owners, token, amount and unmodified memo. No other transfers or inner instructions. Finalized payments only. Do not send a key or seed phrase.",
+  "warning": "Fictional addresses. Offline quote only. Never pay this example.",
+  "input": {
+    "proposed": "68.20H",
+    "company": "68.20H",
+    "site": "52.10H",
+    "status": "active",
+    "effectiveDate": "2027-01-02"
+  }
+}
