@@ -8,6 +8,8 @@ A warehouse and its parent company can have different activity codes. This small
 
 ## Run locally
 
+**MCP Bundle.** [Download the unsigned MCPB archive and checksum](https://github.com/gilmarGNJ/french-supplier-mcp/releases/tag/v1.1.0) for clients that accept local Node.js bundles. Inspect the four files and compare the SHA-256 digest before use. If your client requires a signed bundle, use the [hosted fictional examples](https://rulebench-agents.gilmargnj.chatgpt.site/#import-review).
+
 Inspect [server.mjs](./server.mjs) and save a local copy. With Node.js 22 or later, run the built-in checks.
 
 ```sh
