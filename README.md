@@ -63,6 +63,12 @@ In the October 2026 transition table, 216 of the 732 old French activity codes h
 
 Source: Insee, [NAF 2025 correspondence table](https://www.insee.fr/fr/information/8617910), October 2026. We counted distinct successor codes per NAF Rev. 2 code under the [Open Licence 2.0](https://www.data.gouv.fr/pages/legal/licences/etalab-2-0). All business records in this demonstration are fictional. RuleBench Studio is independent of Insee.
 
+## Using your own activity codes
+
+For actual code comparisons, the [hosted NAF API](https://rulebench-agents.gilmargnj.chatgpt.site/buy) returns the published successors and checks proposed changes. One code costs 0.04 USDC, or 0.15 USDC for up to five. It does not retrieve a business record. A [quote and example request](https://rulebench-agents.gilmargnj.chatgpt.site/v1/catalog) are free. Only an authorized x402 v2 client can make a purchase. This local MCP server stays offline and has no spending capability.
+
+[OpenAPI for buyers](https://rulebench-agents.gilmargnj.chatgpt.site/openapi-paid.json) · [Checkout availability](https://rulebench-agents.gilmargnj.chatgpt.site/v1/availability)
+
 ## Work with RuleBench Studio
 
 [Request a pilot](https://gilmargnj.github.io/rulebench-examples/studio/en/#contact) for one purchasing or CRM workflow. The proposed €95 pilot before tax covers six tailored synthetic cases and a comparison with one run of your agent. Describe the field and the decision you need to test. Leave out client records. Scope, invoicing and prepayment must be confirmed before work begins.
