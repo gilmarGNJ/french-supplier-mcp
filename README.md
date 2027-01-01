@@ -65,11 +65,13 @@ Source: Insee, [NAF 2025 correspondence table](https://www.insee.fr/fr/informati
 
 ## Using your own activity codes
 
-For actual code comparisons, the [hosted NAF API](https://rulebench-agents.gilmargnj.chatgpt.site/buy) returns the published successors and checks proposed changes. One code costs 0.04 USDC, or 0.15 USDC for up to five. It does not retrieve a business record. A [quote and example request](https://rulebench-agents.gilmargnj.chatgpt.site/v1/catalog) are free. Only an authorized x402 v2 client can make a purchase. This local MCP server stays offline and has no spending capability.
+For actual code comparisons, the [hosted NAF API](https://rulebench-agents.gilmargnj.chatgpt.site/buy/naf) returns the published successors and checks proposed changes. One code costs 0.04 USDC. A [batch of up to five](https://rulebench-agents.gilmargnj.chatgpt.site/buy/batch) costs 0.15 USDC. It does not retrieve a business record. A [quote and example request](https://rulebench-agents.gilmargnj.chatgpt.site/v1/catalog) are free. Only an authorized x402 v2 client can make a purchase. This local MCP server stays offline and has no spending capability.
 
 [OpenAPI for buyers](https://rulebench-agents.gilmargnj.chatgpt.site/openapi-paid.json) · [Checkout availability](https://rulebench-agents.gilmargnj.chatgpt.site/v1/availability)
 
-**Moving from French NAF to European NACE 2.1?** A four-digit class can still exist after the change and refer to a different activity. [Check up to 25 French code pairs for 0.50 USDC](https://rulebench-agents.gilmargnj.chatgpt.site/buy#nace). The paid report returns the candidate classes and groups rows by the check a reviewer should make next. It uses French transitions only. Send codes for the same unit, period and primary activity. Leave out identifiers.
+**Moving from French NAF to European NACE 2.1?** A four-digit class can still exist after the change and refer to a different activity. [Check up to 25 French code pairs for 0.50 USDC](https://rulebench-agents.gilmargnj.chatgpt.site/buy/nace). The paid report returns the candidate classes and groups rows by the check a reviewer should make next. It uses French transitions only. Send codes for the same unit, period and primary activity. Leave out identifiers.
+
+For a free quote on a sample pair, send `POST /v1/france/nace-check` with this JSON body `{"rows":[{"rev2":"6201Z","nace21":"6210"}]}`. Without a signature, HTTP 402 returns the price.
 
 ## Work with RuleBench Studio
 
