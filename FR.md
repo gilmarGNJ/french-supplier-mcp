@@ -23,8 +23,10 @@ Source: Insee, [table de correspondances NAF rév. 2 vers NAF 2025](https://www.
 
 ## Vérifier un import avant de modifier le CRM
 
-Le [contrôle NAF vers NACE 2.1](https://rulebench-agents.gilmargnj.chatgpt.site/buy#nace) coûte 0,50 USDC pour 1 à 25 paires de codes français. Le rapport regroupe les lignes à revoir, y compris les cas où les quatre chiffres restent valides mais pourraient changer de sens. Comparez la même unité active, à période et activité principale identiques. N’envoyez aucun identifiant.
+Le [contrôle NAF vers NACE 2.1](https://rulebench-agents.gilmargnj.chatgpt.site/buy/nace) coûte 0,50 USDC pour 1 à 25 paires de codes français. Le rapport regroupe les lignes à revoir, y compris les cas où les quatre chiffres restent valides mais pourraient changer de sens. Comparez la même unité active, à période et activité principale identiques. N’envoyez aucun identifiant.
 
-Pour une correspondance entre deux codes français, le [contrôle NAF 2025](https://rulebench-agents.gilmargnj.chatgpt.site/buy#naf) coûte 0,04 USDC pour une ligne ou [0,15 USDC par lot](https://rulebench-agents.gilmargnj.chatgpt.site/buy#batch) de cinq au maximum. Le devis est gratuit. L’achat sur le service hébergé demande une autorisation x402 v2 sur Base. Le serveur MCP local reste hors ligne.
+Exemple de devis sans paiement pour une paire fictive. Envoyez `POST /v1/france/nace-check` avec le corps JSON `{"rows":[{"rev2":"6201Z","nace21":"6210"}]}`. Sans signature, la réponse HTTP 402 indique le prix.
+
+Pour une correspondance entre deux codes français, le [contrôle NAF 2025](https://rulebench-agents.gilmargnj.chatgpt.site/buy/naf) coûte 0,04 USDC pour une ligne ou [0,15 USDC par lot](https://rulebench-agents.gilmargnj.chatgpt.site/buy/batch) de cinq au maximum. Le devis est gratuit. L’achat sur le service hébergé demande une autorisation x402 v2 sur Base. Le serveur MCP local reste hors ligne.
 
 [Demander un test sur mesure](https://gilmargnj.github.io/rulebench-examples/studio/en/#contact) pour un flux d’achat ou de gestion commerciale. La prestation proposée à 95 € HT couvre six cas fictifs adaptés au flux retenu et la comparaison avec une exécution de votre agent. Périmètre, facturation et règlement à convenir avant intervention.
